@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Putra & Ferika ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #444;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 16px;
+      opacity: 0.95;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      margin-bottom: 35px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+      animation: fadeUp 1.2s ease;
+    }
+
+    .card h2 {
+      color: #ff4d6d;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    /* FOTO UTAMA */
+    .main-photo {
+      width: 100%;
+      border-radius: 18px;
+      margin-bottom: 20px;
+      max-height: 450px;
+      object-fit: cover;
+    }
+
+    /* GALERI */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* TIMELINE */
+    .timeline {
+      border-left: 3px solid #ff4d6d;
+      padding-left: 20px;
+    }
+
+    .timeline-item {
+      margin-bottom: 25px;
+    }
+
+    .timeline-item h3 {
+      margin: 0;
+      color: #ff4d6d;
+      font-size: 16px;
+    }
+
+    .timeline-item p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    /* QUOTES */
+    .quote {
+      font-style: italic;
+      font-size: 16px;
+      color: #666;
+    }
+
+    .heart {
+      text-align: center;
+      font-size: 34px;
+      animation: beat 1.2s infinite;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: rgba(255,255,255,0.25);
+      color: #fff;
+      font-size: 13px;
+    }
+
+    @keyframes beat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Putra & Ferika ❤️</h1>
+    <p>Kisah sederhana, tapi penuh rasa</p>
+  </header>
+
+  <!-- FOTO UTAMA -->
+  <section>
+    <div class="card">
+      <img src="6.jpg" alt="Putra dan Ferika" class="main-photo">
+      <p>
+        Dari dua orang biasa, menjadi cerita yang luar biasa.  
+        Bukan tentang sempurna, tapi tentang selalu bersama 💕
+      </p>
+      <div class="heart">💖</div>
+    </div>
+  </section>
+
+  <!-- CERITA PANJANG -->
+  <section>
+    <div class="card">
+      <h2>Cerita Kami</h2>
+      <p>
+        Pertemuan itu sederhana, bahkan mungkin tidak kami rencanakan.  
+        Namun dari obrolan kecil, tumbuh rasa nyaman yang perlahan menjadi rindu.  
+        Hari demi hari, kebersamaan ini mengajarkan arti sabar, pengertian, dan saling menjaga.
+      </p>
+      <p>
+        Tidak selalu mudah, tapi selalu ada alasan untuk bertahan.  
+        Karena bersama, kami belajar bahwa cinta bukan hanya tentang bahagia,  
+        tapi juga tentang tetap memilih satu sama lain.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALERI FOTO -->
+  <section>
+    <div class="card">
+      <h2>Galeri Kenangan</h2>
+      <div class="gallery">
+        <img src="2.jpg" alt="Kenangan 1">
+        <img src="3.jpg" alt="Kenangan 2">
+        <img src="1.jpg" alt="Kenangan 3">
+        <img src="4.jpg" alt="Kenangan 4">
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section>
+    <div class="card">
+      <h2>Perjalanan Kita</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3> Awal Bertemu:25-mei-2025</h3>
+          <p>Saat semuanya masih terasa canggung, tapi penuh penasaran.</p>
+        </div>
+        <div class="timeline-item">
+          <h3> Mulai Dekat:30-mei-2025</h3>
+          <p>Obrolan sederhana berubah jadi kebiasaan yang dirindukan.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Bersama:5-juni-2025</h3>
+          <p>Belajar saling memahami, menjaga, dan menguatkan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section>
+    <div class="card">
+      <h2>Kata Hati</h2>
+      <p class="quote">
+        “Cinta bukan tentang siapa yang datang lebih dulu,  
+        tapi siapa yang tetap tinggal.”
+      </p>
+      <div class="heart">❤️</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Putra & Ferika ✨ | Dibuat dengan cinta 💕
+  </footer>
+
+</body>
+</html>
